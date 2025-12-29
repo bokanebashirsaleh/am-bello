@@ -1,0 +1,560 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
+
+
+
+
+h1{
+  color:  #EBEBDF;
+  font-family: "Bebas Neue", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+p{
+   font-family: "Bebas Neue", sans-serif;
+
+}
+
+
+
+body{
+  color:  #EBEBDF;
+    line-height: 1.6;
+  overflow-x: hidden;
+  height: 7700px;
+  background-color:#100e1c;
+}
+.navbar {
+  position: fixed;  /* stays on top when scrolling */
+  top: 0;
+  width: 100%;
+  background-color:#100e1c;
+  color: white;
+  padding: 20px 0;
+  z-index: 1000;  /* stays above everything */
+}
+
+.navbar ul {
+  display: flex;
+  justify-content: center;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  flex-wrap: wrap;
+}
+
+.navbar li {
+  margin: 0 20px;
+}
+
+.navbar a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  font-family:"Bebas Neue", sans-serif;
+  font-size: 36px;
+  transition: color 0.3s;
+}
+
+.navbar a:hover {
+  color:#7B011E;;
+  text-decoration: underline;  /* subtle hover effect */
+  font-size: 20px;
+transition: ease-in-out;
+}
+
+
+.company-name{
+  font-size: 45px;
+  color: #7B011E;
+  text-align: center;
+  margin-bottom: 0px;
+  margin-top: 200px;
+  letter-spacing: 2px;
+}
+
+.company-about{
+  text-align: center;
+  color: #7B011E;
+  font-size: 44px;
+  margin-top: 0px;
+  margin-bottom: 10px;
+  letter-spacing: 2.5px;
+  font-style: italic;
+  font-family: dancing script;
+  margin-bottom: 30px;
+}
+
+.vision-section {
+  background:
+    url("belldrop-images/pngtree-creative-global-business-.jpg");
+  background-size: 700px;
+  background-position: center;
+  padding: 80px 20px;
+  text-align: center;
+  height: 300px;
+}
+
+.our-vision{
+  font-size: 60px;
+  text-align: center;
+  font-family: "Bebas Neue", sans-serif;
+  margin-top: -5px;
+  
+}
+
+.vision-about{
+  font-size: 40px;
+  color: white;
+  font-family:"Bebas Neue", sans-serif;
+  font-weight: bold;
+  letter-spacing: 3px;
+  line-height: 50px;
+}
+
+.mission-section {
+  background-color:;
+  color: #fff;
+   font-family:"Bebas Neue", sans-serif;
+  padding: 60px 20px;
+  font-size: 30px;
+}
+
+.mission-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 40px; /* space between text and image */
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.mission-text {
+  flex: 1; /* text takes half the width */
+}
+
+.mission-text h2 {
+  font-size: 32px;
+  margin-bottom: 20px;
+}
+
+.mission-text ul {
+  list-style-type: disc;
+  padding-left: 20px;
+}
+
+.mission-text li {
+  margin-bottom: 15px;
+  font-size: 27px;
+  line-height: 1.6;
+}
+
+.mission-image {
+  flex: 1; /* image takes the other half */
+}
+
+.mission-image img {
+  width: 100%;
+  height: auto;
+  border-radius: 8px; /* optional, rounded corners */
+}
+
+/* Responsive for smaller screens */
+@media (max-width: 768px) {
+  .mission-container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .mission-text ul {
+    padding-left: 0;
+  }
+
+  .mission-image {
+    margin-top: 30px;
+  }
+}
+
+.services-section {
+  padding: 80px 20px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.section-title {
+  text-align: center;
+  font-size: 36px;
+  margin-bottom: 60px;
+  color: #1A1265;
+}
+
+.service {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  margin-bottom: 80px;
+}
+
+.service.reverse {
+  flex-direction: row-reverse;
+}
+
+.service-image {
+  flex: 1;
+}
+
+.service-image img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.service-content {
+  flex: 1;
+}
+
+.service-content h3 {
+  font-size: 36px;
+  margin-bottom: 15px;
+  color: white;
+  font-family:"Bebas Neue", sans-serif;
+}
+
+.service-content p {
+  margin-bottom: 15px;
+  line-height: 1.6;
+}
+
+.service-content ul {
+  padding-left: 20px;
+}
+
+.service-content li {
+  margin-bottom: 8px;
+  font-family: "Bebas Neue", sans-serif;
+  font-size: 25px;
+}
+
+.service-note {
+  margin-top: 15px;
+  font-weight: 500;
+}
+
+
+@media (max-width: 900px) {
+
+  .company-name {
+    font-size: 42px;
+  }
+
+  .mission-container,
+  .service,
+  .service.reverse {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .mission-text h2,
+  .service-content h3 {
+    font-size: 30px;
+  }
+
+  .mission-text ul,
+  .service-content ul {
+    font-size: 17px;
+  }
+
+  .service-image img {
+    max-width: 100%;
+  }
+
+  .navbar ul {
+    gap: 20px;
+  }
+}
+
+@media (max-width: 480px) {
+
+  .company-name {
+    font-size: 34px;
+  }
+
+  .company-about {
+    font-size: 18px;
+  }
+
+  section {
+    padding: 40px 5%;
+  }
+
+  .navbar a {
+    font-size: 16px;
+  }
+}
+
+
+/* ===== GLOBAL RESET ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Roboto", sans-serif;
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+
+/* ===== NAVBAR ===== */
+.navbar {
+  background: #111;
+  padding: 15px 30px;
+}
+
+.navbar ul {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  list-style: none;
+  flex-wrap: wrap;
+}
+
+.navbar a {
+  color: #fff;
+  text-decoration: none;
+  font-size: 28px;
+}
+
+.navbar a:hover {
+  color: #7B011E;
+  font-size: 28px;
+}
+
+/* ===== HERO ===== */
+.company-name {
+  text-align: center;
+  font-size: 60px;
+  margin-top: 80px;
+  font-family: "Bebas Neue", sans-serif;
+}
+
+.company-about {
+  text-align: center;
+  font-size: 22px;
+  margin-bottom: 50px;
+}
+
+/* ===== SECTIONS ===== */
+section {
+  padding: 60px 8%;
+}
+
+/* ===== MISSION / VISION / ABOUT ===== */
+.mission-container {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+
+.mission-text {
+  flex: 1;
+}
+
+.mission-text h2 {
+  font-size: 40px;
+  margin-bottom: 20px;
+}
+
+.mission-text ul {
+  font-size: 20px;
+  padding-left: 20px;
+}
+
+.mission-image {
+  flex: 1;
+}
+
+.mission-image img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+/* ===== SERVICES ===== */
+.services-section {
+  display: flex;
+  flex-direction: column;
+  gap: 80px;
+}
+
+.service {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+
+.service.reverse {
+  flex-direction: row-reverse;
+}
+
+.service-image img {
+  width: 100%;
+  max-width: 450px;
+  border-radius: 10px;
+}
+
+.service-content {
+  flex: 1;
+}
+
+.service-content h3 {
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+.service-content ul {
+  font-size: 18px;
+  padding-left: 20px;
+}
+
+/* ===== CONTACT ===== */
+.contact {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  flex-wrap: wrap;
+  font-size: 18px;
+}
+
+/* ================================================= */
+/* ================= MOBILE ======================== */
+/* ================================================= */
+
+@media (max-width: 900px) {
+
+  .company-name {
+    font-size: 42px;
+  }
+
+  .mission-container,
+  .service,
+  .service.reverse {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .mission-text h2,
+  .service-content h3 {
+    font-size: 30px;
+  }
+
+  .mission-text ul,
+  .service-content ul {
+    font-size: 17px;
+  }
+
+  .service-image img {
+    max-width: 100%;
+  }
+
+  .navbar ul {
+    gap: 20px;
+  }
+}
+
+@media (max-width: 480px) {
+
+  .company-name {
+    font-size: 34px;
+  }
+
+  .company-about {
+    font-size: 18px;
+  }
+
+  section {
+    padding: 40px 5%;
+  }
+
+  .navbar a {
+    font-size: 16px;
+  }
+}
+
+.contact-section {
+  background: ;
+  color: #fff;
+  padding: 60px 8%;
+  text-align: center;
+}
+
+.contact-section h2 {
+  font-size: 40px;
+  margin-bottom: 30px;
+  font-family: "Bebas Neue", sans-serif;
+}
+
+.contact {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.contact-item {
+  font-size: 18px;
+}
+
+.contact-item a {
+  color: #f4b400;
+  text-decoration: none;
+}
+
+.contact-item a:hover {
+  text-decoration: underline;
+}
+
+/* ===== MOBILE ===== */
+@media (max-width: 768px) {
+  .contact {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .contact-section h2 {
+    font-size: 32px;
+  }
+
+  .contact-item {
+    font-size: 16px;
+  }
+}
+
+
+html {
+  scroll-behavior: smooth;
+}
+
+
+.navbar a {
+  position: relative;
+  transition: transform 0.3s ease;
+}
+
+.navbar a:hover {
+  transform: translateY(-3px);
+}
+
+
+
+
+
+
+
